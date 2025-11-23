@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedTape|E-commerce|Website</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- for font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    <!-- for rating icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <img src="logo.png" width="125px">
+                </div>
+                <navbar>
+                    <ul id="MenuItems">
+                        <li> <a href="#">Home</a></li>
+                        <li> <a href="product.html">Products</a></li>
+                        <li> <a href="productdetails.html">About</a></li>
+                        <li> <a href="account.html">Account</a></li>
+                        <li> <a href="order.html">order</a></li>
+                        <li> <a href="cart.html">Cart</a></li>
+                        
+                    </ul>
+                </navbar>
+
+                <img src="menu.png" class="menu-icon" onclick="menutoggle()">
+            </div>
+            <div class="row">
+                <div class="col-2">
+                    <h1> Give Your Workout<br>A New Style !</h1>
+                    <p>Success isn't always about greatness. It's about consistency.
+                        Consistent <br>hard work gains success.Greatness will come.
+                    </p>
+                    <button class="button" onclick="document.location='product.html'">Explore Now
+                        &#8594;</button>
+                </div>
+                <div class="col-2">
+                    <img src="image1.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- Featured categories section -->
+    <div class="categories">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-3">
+                    <img src="category-1.jpg">
+                </div>
+                <div class="col-3">
+                    <img src="category-2.jpg">
+                </div>
+                <div class="col-3">
+                    <img src="category-3.jpg">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Featured products -->
+    <div class="small-container">
+        <h2 class="title">Featured Products</h2>
+        <div class="row">
+            <div class="col-4">
+                <img src="product-1.jpg" onclick="document.location='order.html'">
+                <h4>Red Printed T-Shirt</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 450</p>
+            </div>
+            <div class="col-4">
+                <img src="product-2.jpg" onclick="document.location='order.html'">
+                <h4>HRx Black Shoes</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+                <p> Rs.1000 </p>
+            </div>
+            <div class="col-4">
+                <img src="product-3.jpg" onclick="document.location='order.html'">
+                <h4>Grey Trouser</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+                <p> Rs. 800</p>
+            </div>
+            <div class="col-4">
+                <img src="product-4.jpg" onclick="document.location='order.html'">
+                <h4>Navy-Blue T-Shirt</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 450</p>
+            </div>
+        </div>
+        <h2 class="title">Latest Products</h2>
+        <div class="row">
+            <div class="col-4">
+                <img src="product-5.jpg" onclick="document.location='order.html'">
+                <h4>White Shoes For Men</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 850</p>
+            </div>
+            <div class="col-4">
+                <img src="product-6.jpg" onclick="document.location='order.html'">
+                <h4>Puma Black T-Shirt</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 550</p>
+            </div>
+            <div class="col-4">
+                <img src="product-7.jpg" onclick="document.location='order.html'">
+                <h4>Hrx Sports Shocks</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 350</p>
+            </div>
+            <div class="col-4">
+                <img src="product-8.jpg" onclick="document.location='order.html'">
+                <h4>Fossil Mens-gen Watch</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 7500</p>
+            </div>
+            <div class="col-4">
+                <img src="product-9.jpg" onclick="document.location='order.html'">
+                <h4>Roadster Men Watch</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 850</p>
+            </div>
+            <div class="col-4">
+                <img src="product-10.jpg" onclick="document.location='order.html'">
+                <h4>Xero Black-Red Shoes</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 1800</p>
+            </div>
+            <div class="col-4">
+                <img src="product-11.jpg" onclick="document.location='order.html'">
+                <h4>Spark White Shoes</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 1100</p>
+            </div>
+            <div class="col-4">
+                <img src="product-12.jpg" onclick="document.location='order.html'">
+                <h4>Nike Men Sport's Lower</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p> Rs. 1800</p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- exclusive offers -->
+    <div class="offers">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-2">
+                    <img src="exclusive.png" class="offer-img">
+                </div>
+                <div class="col-2">
+                    <p>Exclusively Available on RedStore</p>
+                    <h1> Smart Band 4</h1>
+                    <small>The Mi smart band Features a 39.9% larger(than Mi band 3) AMOLED color full touch display
+                        with adjustable brightness ,so everything is clear as it can be.
+                    </small>
+                    <a href="product.html" class="button">Buy Now &#8594; </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonials -->
+    <div class="testimonials">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Customers who have strong feelings about an item or brand can find instant relief on social
+                        media. A satisfied customer can simply pull out their phone,
+                        write an emotional review, and post it for all to see — and, relying heavily on your customer’s
+                        social ability to follow,
+                        that review could potentially influence millions of people.
+                    </p>
+                    <div class="ratings">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-o"></i>
+                    </div>
+                    <img src="user-1.png">
+                    <h3> Sean Parker</h3>
+                </div>
+                <div class="col-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Customers who have strong feelings about an item or brand can find instant relief on social
+                        media. A satisfied customer can simply pull out their phone,
+                        write an emotional review, and post it for all to see — and, relying heavily on your customer’s
+                        social ability to follow,
+                        that review could potentially influence millions of people.
+                    </p>
+                    <div class="ratings">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-o"></i>
+                    </div>
+                    <img src="user-2.png">
+                    <h3> Mike Smith</h3>
+                </div>
+                <div class="col-3">
+                    <i class="fa fa-quote-left"></i>
+                    <p>Customers who have strong feelings about an item or brand can find instant relief on social
+                        media. A satisfied customer can simply pull out their phone,
+                        write an emotional review, and post it for all to see — and, relying heavily on your customer’s
+                        social ability to follow,
+                        that review could potentially influence millions of people.
+                    </p>
+                    <div class="ratings">
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star"></i>
+                        <i class="fa fa-star-o"></i>
+                    </div>
+                    <img src="user-3.png">
+                    <h3> Mabel Joe</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- brands -->
+    <div class="brands">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-5">
+                    <img src="logo-godrej.png" onclick="document.location='https://www.godrej.com/'">
+                </div>
+                <div class="col-5">
+                    <img src="logo-oppo.png"
+                        onclick="document.location='https://www.oppo.com/in/store/contents/event/oppo-3rd-anniversary-2024/?gad_source=1&gclid=EAIaIQobChMI5cT9sry1hgMVfSSDAx21YgIpEAAYASAAEgJIpfD_BwE'">
+                </div>
+                <div class="col-5">
+                    <img src="logo-coca-cola.png" onclick="document.location='https://www.coca-colacompany.com/'">
+                </div>
+                <div class="col-5">
+                    <img src="logo-paypal.png" onclick="document.location='https://www.paypal.com/in/home'">
+                </div>
+                <div class="col-5">
+                    <img src="logo-philips.png" onclick="document.location='https://www.philips.co.in/'">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h1>Download Our App</h1>
+                    <p>Download App For Android And iOS Mobile Phones</p>
+                    <div class="app-logo">
+                        <img src="play-store.png"
+                            onclick="document.location='https://play.google.com/store/search?q=amazon&c=apps&hl=en_IN'">
+                        <img src="app-store.png"
+                            onclick="document.location='https://www.apple.com/in/store?afid=p238%7Csfo291LJq-dc_mtid_187079nc38483_pcrid_694334137404_pgrid_109516736059_pntwk_g_pchan__pexid__ptid_kwd-12522920_&cid=aos-IN-kwgo-brand--slid---product-'">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="logo-white.png">
+                    <p>Our Purpose Is TO Sustainably Make The Pleasures And Benefits Of Sports Accesible To Many</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupans</li>
+                        <li>Blog Posts</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliates</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li onclick="document.location='https://www.facebook.com/login/'">Facebook</li>
+                        <li>Twitter</li>
+                        <li onclick="document.location='https://www.instagram.com/accounts/login/?hl=en'">Instagram</li>
+                        <li onclick="document.location='https://www.youtube.com/'">Youtube</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright -2024-Shivam's Website</p>
+        </div>
+    </div>
+    <!-- script for menu toggle -->
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle() {
+            if (MenuItems.style.maxHeight == "0px") {
+                {
+                    MenuItems.style.maxHeight = "200px";
+                }
+            }
+            else {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+    </script>
+
+
+
+</body>
+
+</html>

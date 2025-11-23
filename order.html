@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <title>order</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+           
+    <div class="container">
+        <div class="title">
+            <h2>Product Order Form</h2>
+        </div>
+        <navbar>
+          <ul id="MenuItems">
+              <li> <a href="index.html">Home</a></li>
+              <li> <a href="product.html">Products</a></li>
+              <li> <a href="productdetails.html">About</a></li>
+              <li> <a href="account.html">Account</a></li>
+              <li> <a href="#">order</a></li>
+              <li> <a href="cart.html">Cart</a></li>
+
+
+          </ul>
+      </navbar>
+      <div class="d-flex">
+        <form action="rgt.php" method="post">
+          <label>
+            <span class="fname">Full Name <span class="required">*</span></span>
+            <input type="text" name="name">
+          </label>
+          <label>
+            <span>select item<span class="required">*</span></span>
+            <select name="item">
+              <option value="select">Select a item...</option>
+              <option value="1">Jeans</option>
+              <option value="2">T-shirt</option>
+              <option value="3">Shirt</option>
+              <option value="4">Football</option>
+              <option value="5">Shoes</option>
+              <option value="6">Smart Watch</option>
+              <option value="7">Earphone</option>
+            </select>
+          </label>
+          <label>
+            <span>Quantity of product<span class="required">*</span></span>
+            <input type="number" name="quantity" placeholder="Enter the quantiy item(per pack)" required>
+          </label>
+          <label>
+            <span>Street Address <span class="required">*</span></span>
+            <input type="text" name="address" placeholder="House number and street name" required>
+          </label>
+          <label>
+            <span>Town / City <span class="required">*</span></span>
+            <input type="text" name="city"> 
+          </label>
+          <tr>
+            <br><td> State</td>
+            <td><select name ="state">
+            <option value="Select"></option>selected>select..</option>
+            <option value ="2">Madhaya Pradesh</option>
+            <option value ="3">Oddisa</option >
+            <option value ="4">Bihar</option>
+            <option value ="5">West Bengal</option>
+          </tr>
+          <label>
+            <span>Pincode <span class="required">*</span></span>
+            <input type="number" name="pincode" placeholder="Enter Pincode"> 
+          </label>
+          <label>
+            <span>Phone <span class="required">*</span></span>
+            <input type="tel" name="phone"> 
+          </label>
+          <label>
+            <span>Email Address <span class="required">*</span></span>
+            <input type="email" name="email"> 
+          </label>
+          <label>
+            <span>Want order till <span class="required">*</span></span>
+            <input type="date" name="last_date"> 
+          </label>
+          <div class="input-box">
+            <input type="submit" class="submit" name="or_btn" value="SAVE">
+      </div>
+        </form>
+        <div class="Yorder">
+          <table>
+            <tr>
+              <th colspan="2">Your order</th>
+            </tr>
+            <tr>
+              <td>Product Name x 2(Qty)</td>
+              <td>$88.00</td>
+            </tr>
+            <tr>
+              <td>Subtotal</td>
+              <td>$88.00</td>
+            </tr>
+            <tr>
+              <td>Shipping</td>
+              <td>Free shipping</td>
+            </tr>
+          </table><br>
+          <div>
+            <input type="radio" name="dbt" value="dbt" checked> Direct Bank Transfer
+          </div>
+          <p>
+              Make your payment directly into our bank account. Please use your Order ID as the payment reference. Your order will not be shipped until the funds have cleared in our account.
+          </p>
+          <div>
+            <input type="radio" name="dbt" value="cd"> Cash on Delivery
+          </div>
+          <div>
+            <input type="radio" name="dbt" value="cd"> Paypal <span>
+            <img src="https://www.logolynx.com/images/logolynx/c3/c36093ca9fb6c250f74d319550acac4d.jpeg" alt="" width="50">
+            </span>
+          </div>
+          <button name="or_btn" class="submit" type="submit">Place Order</button>
+        </div><!-- Yorder -->
+       </div>
+      </div>
+
+</body>
+</html>
